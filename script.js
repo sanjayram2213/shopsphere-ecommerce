@@ -68,7 +68,8 @@ const products = [
     name: "Laptop Stand",
     price: 999,
     image:
-      "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?auto=format&fit=crop&w=800&q=80",
+      "https://i5.walmartimages.com/asr/b9b2ea19-b5ca-454f-8682-7afb3a0d1c4e.b0a9f5e7c03b34f7857ccad62d79d206.jpeg"
+,
     category: "Electronics",
   },
   {
